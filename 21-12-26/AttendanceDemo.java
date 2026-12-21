@@ -1,6 +1,4 @@
 
-
-oombu da potta
 abstract class Employee {
 
     final int policyCode;
